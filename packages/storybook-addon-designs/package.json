@@ -46,7 +46,7 @@
     "prepublishOnly": "cp ../../README.md ./ && yarn build"
   },
   "dependencies": {
-    "react-pdf": "^4.0.5"
+    "react-pdf": "^10.4.1"
   },
   "publishConfig": {
     "tag": "latest"
